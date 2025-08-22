@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script src="calc.js"></script>
+</head>
+
+<body>
+
+    <!-- Background -->
+
+    <div class="d-flex align-items-center justify-content-center vw-100 vh-100">
+        <div style="width: 100%;height: 100%; background-color: black;">
+
+            <!-- Calculator Body -->
+
+            <div class="d-flex align-items-center justify-content-center vh-100">
+                <div
+                    style="width: 400px;height: 640px;background-color: #1E2A38;margin-bottom: 20px;border-radius: 10px;">
+
+                    <!-- input feild -->
+
+                    <div class="d-flex align-items-center justify-content-center">
+                        <input placeholder="" id="output" readonly type="text"
+                            style="margin-top: 50px;width: 90%; height: 90px;cursor: auto;background-color: #F5F5F5;font-weight: bold;font-size: 50px;"
+                            class="rounded text-end">
+                    </div>
+
+                    <!-- Button dlt and modules -->
+
+                    <div id="button1" class="d-flex align-items-center justify-content-center"
+                        style="margin-left: 100px;">
+                        <button type="button" id="C-operator" onclick="clearDisplay()">C</button>
+                        <button type="button" id="Dltoperator" onclick="Dlt()">dlt</button>
+                        <button type="button" class="Operators" onclick="displayData('%')">%</button>
+                    </div>
+
+                    <!-- Button 1st row -->
+
+                    <div id="button1" class="d-flex align-items-center justify-content-center  gap-2">
+                        <button type="button" class="button" onclick="displayData('7')">7</button>
+                        <button type="button" class="button" onclick="displayData('8')">8</button>
+                        <button type="button" class="button" onclick="displayData('9')">9</button>
+                        <button type="button" class="Operators" onclick="displayData('+')" >+</button>
+
+                    </div>
+
+                    <!-- Button 2nd row -->
+
+                    <div class="d-flex align-items-center justify-content-center">
+                        <button type="button" class="button" onclick="displayData('4')">4</button>
+                        <button type="button" class="button" onclick="displayData('5')">5</button>
+                        <button type="button" class="button" onclick="displayData('6')">6</button>
+                        <button type="button" class="Operators" onclick="displayData('-')">-</button>
+
+                    </div>
+
+                    <!-- Button 3rd row -->
+
+                    <div class="d-flex align-items-center justify-content-center">
+                        <button type="button" class="button" onclick="displayData('1')">1</button>
+                        <button type="button" class="button" onclick="displayData('2')">2</button>
+                        <button type="button" class="button" onclick="displayData('3')">3</button>
+                        <button type="button" class="Operators" onclick="displayData('*')">X</button>
+
+                    </div>
+
+                    <!-- Button 4th row -->
+
+                    <div class="d-flex align-items-center justify-content-center">
+                        <button type="button" class="button" onclick="displayData('.')">.</button>
+                        <button type="button" class="button" onclick="displayData('0')">0</button>
+                        <button type="button" class="button" onclick=" Result()">=</button>
+                        <button type="button" class="button" onclick="displayData('/')">/</button>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
